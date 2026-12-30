@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MandlCore: free pixel games</title>
-<meta name="description" content="MandlCore is a small independent game studio. Play our free pixel games in your browser: SmashRL, a fast platform fighter, and Lumenfall, a 2D adventure.">
+<meta name="description" content="MandlCore is a small independent game studio. Play our free pixel games in your browser: SmashRL, a fast platform fighter, and the 2D adventures Lumenfall and Stonebound.">
 <link rel="icon" href="favicon.png">
 <link rel="canonical" href="https://mandlcoreofficial.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MandlCore">
 <meta property="og:title" content="MandlCore: free pixel games">
-<meta property="og:description" content="MandlCore is a small independent game studio. Play our free pixel games in your browser: SmashRL, a fast platform fighter, and Lumenfall, a 2D adventure.">
+<meta property="og:description" content="MandlCore is a small independent game studio. Play our free pixel games in your browser: SmashRL, a fast platform fighter, and the 2D adventures Lumenfall and Stonebound.">
 <meta property="og:url" content="https://mandlcoreofficial.github.io/">
 <meta property="og:image" content="https://mandlcoreofficial.github.io/banner.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,6 +21,8 @@ const LINKS = {
   smashrl:   'https://smashrl.onrender.com',   // your SmashRL Render link
   lumenfall: 'https://lumenfall-i3m2.onrender.com',   // your Lumenfall Render link
   download:  'https://github.com/MandlCoreOfficial/Lumenfall/releases/latest',
+  stonebound: 'https://mandlcoreofficial.github.io/Stonebound/',   // runs on GitHub Pages, no Render needed
+  stoneboundDownload: 'https://github.com/MandlCoreOfficial/Stonebound/releases/latest',
   github:    'https://github.com/MandlCoreOfficial',   // your GitHub organization link
   form:      '',   // optional: your Google Form link for bug reports. Players then need no GitHub account
 };
@@ -61,9 +63,10 @@ footer{background:#05020d;padding:28px 0;font-size:16px;color:var(--mist)}
 <main id="games">
 <section class="game"><div class="in"><img src="smashrl.png" width="1152" height="648" alt="SmashRL title screen: two fighters on a harbour rooftop at sunset"><div><h2>SmashRL</h2><p>A fast platform fighter built on fluid combos. 15 fighters, 5 stages, online matches, and a 100-level flight over a neon city.</p><div class="btns"><a class="btn" data-link="smashrl">Play SmashRL</a></div></div></div></section>
 <section class="game"><div class="in"><img src="lumenfall.png" width="1152" height="648" alt="Lumenfall title screen over an autumn forest"><div><h2>Lumenfall</h2><p>A 2D adventure in two chapters. Carry your lantern through the Verdant Hollows and the Sunspire Wastes, and face what guards them.</p><div class="btns"><a class="btn" data-link="lumenfall">Play Lumenfall</a><a class="btn two" data-link="download">Download</a></div></div></div></section>
+<section class="game"><div class="in"><img src="stonebound.png" width="1152" height="648" alt="Stonebound title screen: seven glowing stones over purple mountains at dusk"><div><h2>Stonebound</h2><p>A pixel adventure with a stick. Win the seven magic stones, solve six temples, free the behemoths and face the Hollow King.</p><div class="btns"><a class="btn" data-link="stonebound">Play Stonebound</a><a class="btn two" data-link="stoneboundDownload">Download</a></div></div></div></section>
 </main>
 <div class="in more" style="grid-template-columns:minmax(0,640px)">
-<section id="bugs"><h2>Found a bug?</h2><p>Tell us what happened, what you did just before, and which browser you use. Never write your password.</p><div class="btns"><a class="btn" data-link="form" data-quiet>Report a bug</a></div><p class="alt">Have a GitHub account? Write to us about:</p><div class="btns"><a class="btn two" data-bug="SmashRL">SmashRL</a><a class="btn two" data-bug="Lumenfall">Lumenfall</a></div></section>
+<section id="bugs"><h2>Found a bug?</h2><p>Tell us what happened, what you did just before, and which browser you use. Never write your password.</p><div class="btns"><a class="btn" data-link="form" data-quiet>Report a bug</a></div><p class="alt">Have a GitHub account? Write to us about:</p><div class="btns"><a class="btn two" data-bug="SmashRL">SmashRL</a><a class="btn two" data-bug="Lumenfall">Lumenfall</a><a class="btn two" data-bug="Stonebound">Stonebound</a></div></section>
 </div>
 <footer><div class="in">&copy; 2026 MandlCore &nbsp;·&nbsp; <a href="privacy.html">Privacy</a></div></footer>
 <script>
