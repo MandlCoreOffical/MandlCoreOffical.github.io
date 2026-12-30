@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mandlcoreoffical.github.io/sitemap.xml
+Sitemap: https://mandlcoreofficial.github.io/sitemap.xml
